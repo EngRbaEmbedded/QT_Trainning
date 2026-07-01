@@ -1,0 +1,9 @@
+# Qt Creator build directories
+build-*/
+*.pro.user
+*.pro.user.*
+*.autosave
+
+# OS junk
+desktop.ini
+Thumbs.db
